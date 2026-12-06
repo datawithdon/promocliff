@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; require-trusted-types-for 'script'; trusted-types default">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="PromoCliff tracks when your Canadian promo savings rates and GICs end, adds reminders to your calendar, and compares where to move the money. No login, nothing uploaded.">
+  <meta name="theme-color" content="#134e4a">
+  <title>PromoCliff</title>
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#/accounts"><img src="icons/icon.svg" alt="" width="28" height="28">PromoCliff</a>
+      <nav aria-label="Main">
+        <a href="#/accounts" data-view="accounts">Accounts</a>
+        <a href="#/rates" data-view="rates">Rates</a>
+        <a href="#/data" data-view="data">Data</a>
+      </nav>
+    </div>
+  </header>
+  <main id="view" tabindex="-1"><p class="empty">Loading…</p></main>
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+  <footer>PromoCliff runs in your browser and never uploads your accounts. The rates are a dated snapshot and can change at any time, so confirm them with the bank before you move money. Estimates are before tax. This isn't financial advice, and PromoCliff isn't affiliated with any bank.</footer>
+  <noscript><p class="empty">PromoCliff needs JavaScript.</p></noscript>
+</body>
+</html>

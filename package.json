@@ -1,0 +1,12 @@
+{
+  "name": "promocliff",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tracks when Canadian promo savings rates and GICs end, and compares where to move the money. Static web app; runs entirely in the browser.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "start": "python3 -m http.server 8000 --bind 127.0.0.1"
+  },
+  "license": "MIT"
+}

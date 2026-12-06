@@ -1,0 +1,14 @@
+{
+  "name": "PromoCliff: promo savings rate tracker",
+  "short_name": "PromoCliff",
+  "description": "Know before your promo savings rate or GIC ends, and where to move the money. Runs on your device.",
+  "start_url": "./#/accounts",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f8f7",
+  "theme_color": "#134e4a",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
